@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "foxboy",
+  "version": "2.1.0",
+  "name": "Foxboy",
+  "description": "Голос лиса: лисий облик, пещерное эхо и поиски потерянного голоса",
+  "environment": "*",
+  "mixins": ["foxboy.mixins.json"],
+  "entrypoints": { "main": ["mod.foxboy.Foxboy"], "client": ["mod.foxboy.FoxboyClient"] },
+  "depends": { "minecraft": "1.20.1", "fabricloader": ">=0.15.0", "fabric-api": "*", "java": ">=17" }
+}

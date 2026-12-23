@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "foxboy:voice_shard"
+    },
+    {
+      "item": "foxboy:voice_shard"
+    },
+    {
+      "item": "foxboy:voice_shard"
+    },
+    {
+      "item": "minecraft:amethyst_block"
+    }
+  ],
+  "result": {
+    "item": "foxboy:fox_voice"
+  }
+}

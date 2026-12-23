@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "mod.foxboy.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["CharmMixin"],
+  "client": ["SkinMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

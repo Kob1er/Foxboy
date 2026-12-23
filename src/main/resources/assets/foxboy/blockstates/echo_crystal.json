@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "foxboy:block/echo_crystal"
+    },
+    "powered=true": {
+      "model": "foxboy:block/echo_crystal"
+    }
+  }
+}
