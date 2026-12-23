@@ -102,7 +102,7 @@ public class Foxboy implements ModInitializer {
         if (!player.isAlive() || player.isSpectator() || !player.getCommandTags().contains(TAG)) return;
         int old = skinOf(player);
         int skin = (old + 1) % NAMES.length;
-        player.removeCommandTag(SKIN_TAG + old);
+        player.removeScoreboardTag(SKIN_TAG + old);
         player.addCommandTag(SKIN_TAG + skin);
         if (!player.getCommandTags().contains(OFF)) tickForm(player);
         player.sendMessage(Text.literal("Скин: " + NAMES[skin]), true);
@@ -115,7 +115,7 @@ public class Foxboy implements ModInitializer {
             return;
         }
         if (player.getCommandTags().contains(OFF)) {
-            player.removeCommandTag(OFF);
+            player.removeScoreboardTag(OFF);
             tickForm(player);
         } else {
             player.addCommandTag(OFF);
@@ -184,8 +184,8 @@ public class Foxboy implements ModInitializer {
 
         ritual.remove(player.getUuid());
         if (transformed) {
-            player.removeCommandTag(TAG);
-            player.removeCommandTag(OFF);
+            player.removeScoreboardTag(TAG);
+            player.removeScoreboardTag(OFF);
             removeForm(player);
             player.setStackInHand(Hand.MAIN_HAND, new ItemStack(Items.BUCKET));
             player.sendMessage(Text.literal("Вы снова обычный человек"), true);
