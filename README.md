@@ -12,7 +12,7 @@
 
 ### Лисий облик
 - Ушки, рожки, крылья, пушистый хвост, худи, полосатые чулки и несколько скинов
-- Сила II, скорость II, прыгучесть II, ночное зрение и планирование (присесть в воздухе)
+- Сила II, скорость II, прыгучесть II, ночное зрение, двойной прыжок (пробел в воздухе) и парение (держать пробел)
 - Обычные мобы не выбирают тебя целью
 - Выкачивание сил: присядь и нажми ПКМ по мобу пустой рукой
 - **Умиление (Z):** враги теряются и нападают друг на друга
@@ -25,6 +25,12 @@
 5. **Награда:** **лисий крик (V)**, который отбрасывает и подсвечивает врагов.
 
 **Эхо-кристалл** (нотный блок и 4 осколка аметиста) отвлекает Эхо звоном и гасит шум.
+
+### Глава 2: Король Эха
+После возвращения голоса сделай **Зов глубин** (эхо-кристалл, 2 алмаза, аметистовый блок) и используй его ниже Y=50. Из Короля выпадает Сердце Эха.
+
+### Предметы
+Все лежат во вкладке «Голос лиса»: дневник (воспоминания и цель), колокольчик (лечение), печенье, эхо-клинок, Зов глубин и лисий оберег.
 
 ### Управление
 | Клавиша | Действие |
@@ -47,7 +53,7 @@ A mod about a cute furry femboy fox whose voice was shattered by the caves. The 
 
 ### Fox form
 - Ears, little horns, wings, a fluffy tail, a hoodie, striped thigh-highs and several skins
-- Strength II, Speed II, Jump Boost II, night vision and gliding (sneak while in the air)
+- Strength II, Speed II, Jump Boost II, night vision, double jump (Space in mid-air) and gliding (hold Space)
 - Regular mobs do not target you
 - Power drain: sneak and right-click a mob with an empty hand
 - **Cute charm (Z):** enemies get confused and attack each other
@@ -60,6 +66,12 @@ A mod about a cute furry femboy fox whose voice was shattered by the caves. The 
 5. **Reward:** the **Fox scream (V)**, which knocks enemies back and makes them glow.
 
 The **Echo Crystal** (a note block and 4 amethyst shards) distracts the Echo with its chime and resets the noise.
+
+### Chapter 2: the Echo King
+After restoring the voice, craft the **Call of the Deep** (Echo Crystal, 2 diamonds, amethyst block) and use it below Y=50. The King drops the Echo Heart.
+
+### Items
+All are in the "Voice of the Fox" tab: journal, bell (healing), cookie, Echo Blade, Call of the Deep and Fox Amulet.
 
 ### Controls
 | Key | Action |
