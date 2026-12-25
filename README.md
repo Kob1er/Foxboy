@@ -1,6 +1,6 @@
 # Голос лиса / Voice of the Fox
 
-**Minecraft Java 1.20.1 · Fabric · версия 2.9.0**
+**Minecraft Java 1.20.1 · Fabric · версия 3.0.1**
 
 Мод о лисе Рине, чей голос пещеры разбили на осколки. Ты принимаешь его облик, сражаешься с тенями и возвращаешь ему песню.
 
@@ -13,7 +13,7 @@
 ## Гайд на русском
 
 ### Содержание
-[Установка](#установка) · [Сюжет](#сюжет) · [Подготовка](#подготовка) · [Камертон](#камертон) · [Ритуал](#ритуал) · [Лисий облик](#лисий-облик) · [Способности](#способности) · [Эхо и осколки](#эхо-и-осколки) · [Возвращение голоса](#возвращение-голоса) · [Король Эха](#король-эха) · [Предметы](#предметы) · [Враги](#враги) · [Если не работает](#если-не-работает)
+[Установка](#установка) · [Сюжет](#сюжет) · [Подготовка](#подготовка) · [Камертон](#камертон) · [Лунная руда и структуры](#лунная-руда-и-структуры) · [Ритуал](#ритуал) · [Лисий облик](#лисий-облик) · [Способности](#способности) · [Эхо и осколки](#эхо-и-осколки) · [Возвращение голоса](#возвращение-голоса) · [Король Эха](#король-эха) · [Предметы](#предметы) · [Враги](#враги) · [Если не работает](#если-не-работает)
 
 ### Установка
 1. Установи **Fabric Loader** для Minecraft 1.20.1.
@@ -33,12 +33,10 @@
 | Что | Зачем | Где взять |
 |---|---|---|
 | 3 слитка железа, 1 осколок аметиста | камертон | руда; аметистовые жеоды |
-| Аметистовый блок | центр круга | 4 осколка аметиста квадратом 2×2 |
-| 4 свечи | круг | нить над пчелиными сотами |
-| Огниво | зажечь свечи | слиток железа + кремень |
-| Сладкие ягоды | ритуал | кусты в тайге |
-
-**Соты:** подойди с ножницами к улью, из которого капает мёд. Костёр под ульем не даст пчёлам напасть.
+| 4 лунных камня + аметистовый блок | Лунный алтарь | лунная руда; 4 осколка аметиста 2×2 |
+| 4 свечи | круг | нить над пчелиными сотами (есть в святилище) |
+| Огниво | зажечь свечи | железо + кремень (есть в святилище) |
+| Сладкие ягоды | ритуал | кусты в тайге (есть в святилище) |
 
 ### Камертон
 Крафт (Ж: железо, А: осколок аметиста):
@@ -53,8 +51,27 @@
 - **Сюжет:** при первом звоне ниже Y=50 под потолком тебе ответит Рин.
 - **Шум:** после ритуала каждый звон ниже Y=50 добавляет 15% шума.
 
+### Лунная руда и структуры
+**Лунная руда:** мерцает в камне и глубинном сланце, высоты от −48 до 48. Нужна **железная кирка** или лучше. Даёт лунный камень, удача увеличивает добычу. Камертон тоже её находит.
+
+**Лунный алтарь:** 4 лунных камня крестом вокруг аметистового блока.
+```
+. М .
+М А М
+. М .
+```
+**Святилище лиса** (на поверхности: леса, тайга, равнины, луга, саванна): каменная площадка с брёвнами и фонарями, в центре готовый алтарь и незажжённые свечи, в сундуке лунные камни, ягоды, огниво и припасы.
+
+**Эхо-руины** (под землёй): зал из плитняка с эхо-кристаллом, аметистом, лунной рудой и сундуком с ценностями.
+
+Найти с читами: `/locate structure foxboy:fox_shrine` и `/locate structure foxboy:echo_ruins`. Руда и структуры появляются **только в новых чанках**: в старом мире отойди в неисследованные места или создай новый мир.
+
 ### Ритуал
-Вид сверху (А: аметистовый блок, С: зажжённая свеча, точка: пустой блок):
+**Шаг 1. Рин.** Прозвони камертоном пещеру ниже Y=50 под потолком. Появится призрак Рина и расскажет, что делать. Позови его камертоном ещё раз, если забыл.
+
+**Шаг 2. Алтарь.** Добудь лунные камни и собери алтарь или найди святилище.
+
+**Шаг 3. Свечи.** Вид сверху (А: алтарь, С: горящая свеча, точка: пустой блок):
 ```
 . . С . .
 . . . . .
@@ -62,21 +79,26 @@
 . . . . .
 . . С . .
 ```
-1. Дождись **ночи**.
-2. Поставь аметистовый блок (не «цветущий») и 4 свечи **через один блок** по сторонам, не по диагонали. Факелы не подходят.
-3. Зажги каждую свечу огнивом.
-4. Встань на аметист, возьми **сладкие ягоды** в правую руку.
-5. **Держи Shift 3 секунды.** Фиолетовые частицы значат, что всё верно.
+**Шаг 4.** Дождись ночи, возьми **сладкие ягоды** и нажми **ПКМ по алтарю**. Появится Рин.
 
-**Вернуться в человека:** тот же ритуал, но с **ведром молока**. Облик сохраняется после смерти, клавиша **R** скрывает и возвращает его.
+**Шаг 5. Заклинания.** Открой чат (**T**) и повторяй за Рином по очереди:
+1. `Луна, услышь мой голос`
+2. `Хвост и уши, лисий шаг`
+3. `Я принимаю песню Рина`
+
+Регистр, запятые и «ё» не важны. На каждое даётся минута, ошибаться можно. Круг распадётся, если отойти дальше 8 блоков, погасить свечи, сломать алтарь или умереть.
+
+**Вернуться в человека:** ПКМ по алтарю **ведром молока**. Облик сохраняется после смерти, **R** скрывает и возвращает его.
 
 ### Лисий облик
 **Постоянно:** сила III, защита III (урон меньше на 60%), скорость II, прыгучесть II, регенерация I, ночное зрение. Значки эффектов скрыты.
 
-**Модель:** выше игрока, с ушками, мордочкой, чёлкой, лапками и пышным хвостом. **G** меняет скин: свой скин с нарядом, белый, розовый, чёрно-розовый, чёрный.
+**Внешность:** облик полностью заменяет твой скин: рыжий лис в лавандовом худи с ушками, лапами и пышным хвостом.
+
+**Рост:** по умолчанию 2.1 блока, стоя в проход высотой 2 блока не пройти (только присев). **Стрелка вниз** уменьшает рост до 1 блока, **стрелка вверх** увеличивает до 3 блоков, шаг 0.1. Вместе с ростом меняются хитбокс и высота глаз.
 
 **Движение:**
-- **пробел в воздухе:** второй прыжок;
+- **отпусти и нажми пробел в воздухе:** второй прыжок;
 - **держать пробел при падении:** парение вперёд по взгляду;
 - оба приёма спасают от урона при падении.
 
@@ -121,7 +143,7 @@
 
 ### Возвращение голоса
 1. Соедини на верстаке **3 осколка голоса и аметистовый блок** в любом порядке.
-2. Ночью встань в ритуальный круг в лисьем облике.
+2. Ночью встань рядом с алтарём с четырьмя горящими свечами, в лисьем облике.
 3. **ПКМ** с «Голосом лиса». Присесть не нужно.
 
 Откроется **лисий крик (V)**.
@@ -177,9 +199,11 @@
 ### Если не работает
 | Проблема | Что проверить |
 |---|---|
-| Ритуал не начинается | ночь; именно свечи и они горят; 1 пустой блок между свечой и аметистом; ягоды в правой руке |
+| Ритуал не начинается | Рин уже отвечал камертону; ночь; 4 горящие свечи в двух блоках от алтаря; ягоды в правой руке |
+| Рин не реагирует на заклинание | дождись фразы «Повторяй»; пиши в обычный чат без команды |
+| Нет руды и святилищ | они только в новых чанках |
 | Эхо не приходит | выживание; не мирная сложность; ниже Y=50; нет неба над головой; ритуал пройден |
-| «Голос молчит» | облик включён (R); ночь; круг собран полностью |
+| «Голос молчит» | облик включён (R); ночь; алтарь рядом и все свечи горят |
 | Зов не срабатывает | голос уже возвращён; ниже Y=50; есть свободное место |
 | Способности не нажимаются | облик включён; клавиши не заняты другими модами |
 
@@ -188,7 +212,7 @@
 ## English guide
 
 ### Contents
-[Installation](#installation) · [Story](#story) · [Preparation](#preparation) · [Tuning Fork](#tuning-fork) · [Ritual](#ritual) · [Fox form](#fox-form) · [Abilities](#abilities) · [Echo and shards](#echo-and-shards) · [Restoring the voice](#restoring-the-voice) · [Echo King](#echo-king) · [Items](#items) · [Enemies](#enemies) · [Troubleshooting](#troubleshooting)
+[Installation](#installation) · [Story](#story) · [Preparation](#preparation) · [Tuning Fork](#tuning-fork) · [Moon ore and structures](#moon-ore-and-structures) · [Ritual](#ritual) · [Fox form](#fox-form) · [Abilities](#abilities) · [Echo and shards](#echo-and-shards) · [Restoring the voice](#restoring-the-voice) · [Echo King](#echo-king) · [Items](#items) · [Enemies](#enemies) · [Troubleshooting](#troubleshooting)
 
 *In-game story messages are currently in Russian only.*
 
@@ -210,12 +234,10 @@ Chapters unlock in the **Fox Journal**, given on first join (also crafted from a
 | Item | Used for | Where to get it |
 |---|---|---|
 | 3 iron ingots, 1 amethyst shard | Tuning Fork | ore; amethyst geodes |
-| Amethyst block | center of the circle | 4 shards in a 2×2 square |
-| 4 candles | circle | string above honeycomb |
-| Flint and steel | lighting candles | iron ingot + flint |
-| Sweet berries | ritual | taiga bushes |
-
-**Honeycomb:** use shears on a beehive dripping honey. A campfire under it keeps the bees calm.
+| 4 moonstones + amethyst block | Moon Altar | Moon Ore; 4 shards 2×2 |
+| 4 candles | circle | string above honeycomb (found in the shrine) |
+| Flint and steel | lighting candles | iron + flint (found in the shrine) |
+| Sweet berries | ritual | taiga bushes (found in the shrine) |
 
 ### Tuning Fork
 Recipe (I: iron, A: amethyst shard):
@@ -230,30 +252,40 @@ I . I
 - **Story:** the first ring below Y=50 under a roof gets an answer from Rin.
 - **Noise:** after the ritual, each ring below Y=50 adds 15% noise.
 
-### Ritual
-Top view (A: amethyst block, C: lit candle, dot: empty block):
-```
-. . C . .
-. . . . .
-C . A . C
-. . . . .
-. . C . .
-```
-1. Wait for **night**.
-2. Place an amethyst block (not budding) and 4 candles **one block away** on each side, not diagonally. Torches do not work.
-3. Light every candle.
-4. Stand on the amethyst holding **sweet berries** in your main hand.
-5. **Hold Shift for 3 seconds.** Purple particles mean the circle is correct.
+### Moon ore and structures
+**Moon Ore** glows in stone and deepslate between Y −48 and 48. Needs an **iron pickaxe** or better, drops Moonstone, works with Fortune. The Tuning Fork finds it.
 
-**Turn back:** the same ritual with a **milk bucket**. The form survives death; **R** hides and shows it.
+**Moon Altar:** 4 moonstones in a plus shape around an amethyst block.
+
+**Fox Shrine** (surface: forests, taiga, plains, meadows, savanna): a stone platform with a ready altar, unlit candles and a chest with moonstones, berries, flint and steel.
+
+**Echo Ruins** (underground): a tiled hall with an Echo Crystal, Moon Ore and a loot chest.
+
+With cheats: `/locate structure foxboy:fox_shrine`, `/locate structure foxboy:echo_ruins`. Ore and structures generate **only in new chunks**.
+
+### Ritual
+1. Ring the Tuning Fork below Y=50 under a roof. Rin appears and tells you what to do.
+2. Craft the Moon Altar or find a shrine.
+3. Place 4 lit candles two blocks from the altar, one on each side.
+4. At night, **right-click the altar** with sweet berries.
+5. Open chat (**T**) and repeat Rin's spells. They are in Russian and must be typed as shown:
+   - `Луна, услышь мой голос`
+   - `Хвост и уши, лисий шаг`
+   - `Я принимаю песню Рина`
+
+One minute per spell. Case and punctuation do not matter. The circle breaks if you go more than 8 blocks away, the candles go out, or you die.
+
+**Turn back:** right-click the altar with a milk bucket. **R** hides and shows the form.
 
 ### Fox form
 **Always on:** Strength III, Resistance III (60% less damage), Speed II, Jump Boost II, Regeneration I, night vision. Effect icons are hidden.
 
-**Model:** taller than a player, with ears, muzzle, bangs, paws and a fluffy tail. **G** cycles skins: your own with an outfit, white, pink, black-pink, black.
+**Look:** the form fully replaces your skin: an orange fox in a lavender hoodie with ears, paws and a tail.
+
+**Height:** 2.1 blocks by default, so you cannot walk upright through a 2-block gap. **Down arrow** shrinks you to as low as 1 block, **Up arrow** grows you up to 3 blocks. Hitbox and eye height change too.
 
 **Movement:**
-- **Space in mid-air:** double jump;
+- **release and press Space in mid-air:** double jump;
 - **hold Space while falling:** glide toward where you look;
 - both protect from fall damage.
 
@@ -298,7 +330,7 @@ The bar shows from 20%. Noise builds half as fast after the voice returns.
 
 ### Restoring the voice
 1. Craft **3 Voice Shards + an amethyst block**, any order.
-2. At night, stand in the ritual circle in fox form.
+2. At night, in fox form, stand next to the altar with four lit candles.
 3. **Right-click** with the Fox Voice.
 
 This unlocks the **Fox scream (V)**.
@@ -349,8 +381,9 @@ Hounds and silencers appear only after the ritual, at most four nearby. **Torche
 ### Troubleshooting
 | Problem | Check |
 |---|---|
-| Ritual does not start | night; real candles, lit; one empty block between candle and amethyst; berries in main hand |
+| Ritual does not start | Rin has answered your fork; night; 4 lit candles; berries in main hand |
+| No ore or shrines | they appear only in new chunks |
 | No Echo | Survival; not Peaceful; below Y=50; no sky above; ritual done |
-| "The voice is silent" | form visible (R); night; full circle |
+| "The voice is silent" | form visible (R); night; altar nearby, all candles lit |
 | The Call fails | voice restored; below Y=50; enough room |
 | Abilities do nothing | form active; keys not taken by other mods |
