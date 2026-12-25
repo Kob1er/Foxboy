@@ -5,8 +5,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          if ls *.zip >/dev/null 2>&1; then unzip -o "$(ls *.zip | sort -V | tail -n 1)"; fi
+      - name: unzip
+        run: |
+          ZIP=$(ls Voice*.zip 2>/dev/null | sort -V | tail -n 1)
+          if [ -n "$ZIP" ]; then unzip -o "$ZIP"; fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -15,7 +17,6 @@ jobs:
         with:
           gradle-version: '8.8'
       - run: gradle build
-      - run: mv build/libs/*.jar build/libs/VoiceOfTheFox-$(ls foxboy-*.zip | sort -V | tail -n 1 | cut -d- -f2).jar
       - uses: actions/upload-artifact@v4
         with:
           name: VoiceOfTheFox
