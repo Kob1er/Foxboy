@@ -1,6 +1,6 @@
 # Голос лиса / Voice of the Fox
 
-**Minecraft Java 1.20.1 · Fabric · версия 3.0.1**
+**Minecraft Java 1.20.1 · Fabric · версия 3.3.0**
 
 Мод о лисе Рине, чей голос пещеры разбили на осколки. Ты принимаешь его облик, сражаешься с тенями и возвращаешь ему песню.
 
@@ -23,7 +23,9 @@
 Играть лучше в **выживании** и на сложности **не ниже лёгкой**: в творческом и на мирной враги не появляются.
 
 ### Сюжет
-Лис Рин пел в аметистовых пещерах. От его песен чудовища засыпали. Однажды ему ответило Пустое Эхо, у которого не было ничего своего, и попыталось забрать голос. Песня разбилась на осколки.
+**Книга «Гайд лиса»** с полным прохождением выдаётся при первом входе и после каждого обновления мода. Вернуть её: **присесть + ПКМ дневником**.
+
+Лис Рин пел в кристальных пещерах. От его песен чудовища засыпали. Однажды ему ответило Пустое Эхо, у которого не было ничего своего, и попыталось забрать голос. Песня разбилась на осколки.
 
 Когда-то Рин вывел тебя из пещеры своей песней, поэтому только ты слышишь его без голоса. Чтобы вернуть долг, нужны лисьи уши, ноги и живучесть.
 
@@ -32,18 +34,18 @@
 ### Подготовка
 | Что | Зачем | Где взять |
 |---|---|---|
-| 3 слитка железа, 1 осколок аметиста | камертон | руда; аметистовые жеоды |
-| 4 лунных камня + аметистовый блок | Лунный алтарь | лунная руда; 4 осколка аметиста 2×2 |
+| 3 слитка железа, 1 медный слиток | камертон | руда |
+| 4 лунных камня + каменные кирпичи | Лунный алтарь | лунная руда; 4 камня 2×2 |
 | 4 свечи | круг | нить над пчелиными сотами (есть в святилище) |
 | Огниво | зажечь свечи | железо + кремень (есть в святилище) |
 | Сладкие ягоды | ритуал | кусты в тайге (есть в святилище) |
 
 ### Камертон
-Крафт (Ж: железо, А: осколок аметиста):
+Крафт (Ж: железо, М: медный слиток):
 ```
 Ж . Ж
 . Ж .
-. А .
+. М .
 ```
 **ПКМ** с камертоном. Перезарядка 3 секунды, он не тратится.
 - **Пустота:** `Пустота: 7 бл.` значит, что по взгляду за стеной примерно в 7 блоках есть воздух. Дальность 24 блока.
@@ -54,22 +56,24 @@
 ### Лунная руда и структуры
 **Лунная руда:** мерцает в камне и глубинном сланце, высоты от −48 до 48. Нужна **железная кирка** или лучше. Даёт лунный камень, удача увеличивает добычу. Камертон тоже её находит.
 
-**Лунный алтарь:** 4 лунных камня крестом вокруг аметистового блока.
+**Лунный алтарь:** 4 лунных камня крестом вокруг блока каменных кирпичей.
 ```
 . М .
-М А М
+М К М
 . М .
 ```
-**Святилище лиса** (на поверхности: леса, тайга, равнины, луга, саванна): каменная площадка с брёвнами и фонарями, в центре готовый алтарь и незажжённые свечи, в сундуке лунные камни, ягоды, огниво и припасы.
+**Обе структуры нужны по сюжету.** Камертон (**ПКМ**) пишет в чат расстояние, сторону света и координаты нужной.
 
-**Эхо-руины** (под землёй): зал из плитняка с эхо-кристаллом, аметистом, лунной рудой и сундуком с ценностями.
+**Святилище лиса** (на поверхности: леса, тайга, равнины, луга, саванна): каменная площадка с брёвнами и фонарями, в центре готовый алтарь и незажжённые свечи, в сундуке **Свиток Рина** (без него ритуал не начнётся), лунные камни, ягоды, огниво и припасы.
+
+**Эхо-руины** (под землёй): зал из плитняка с эхо-кристаллом, лунной рудой и сундуком, где лежит **Забытый куплет** (нужен, чтобы вызвать Короля).
 
 Найти с читами: `/locate structure foxboy:fox_shrine` и `/locate structure foxboy:echo_ruins`. Руда и структуры появляются **только в новых чанках**: в старом мире отойди в неисследованные места или создай новый мир.
 
 ### Ритуал
 **Шаг 1. Рин.** Прозвони камертоном пещеру ниже Y=50 под потолком. Появится призрак Рина и расскажет, что делать. Позови его камертоном ещё раз, если забыл.
 
-**Шаг 2. Алтарь.** Добудь лунные камни и собери алтарь или найди святилище.
+**Шаг 2. Святилище и алтарь.** Найди святилище и возьми **Свиток Рина** (держи в инвентаре). Ритуал можно провести там же или у своего алтаря.
 
 **Шаг 3. Свечи.** Вид сверху (А: алтарь, С: горящая свеча, точка: пустой блок):
 ```
@@ -119,7 +123,7 @@
 | **H** | Нюх | враги в 40 блоках светятся 10 с | 10 с | разведка пещеры |
 | **J** | Тень | невидимость 8 с, враги теряют цель | 20 с | передышка |
 | **K** | Удар лапами | 5 сердец урона и отброс в радиусе 5 | 7 с | толпа вплотную |
-| **V** | Лисий крик | отброс и подсветка в радиусе 10 | 7 с | только после возвращения голоса |
+| **V** | Песнь лиса | радиус 14: 8 сердец урона (теням 12), отброс и оглушение на 5 с; лечит лиса на 5 сердец, снимает темноту, медлительность, яд и иссушение, сбрасывает шум | 20 с | главный удар, против Короля; только после возвращения голоса |
 
 **Про умиление:** одиночный враг и криперы просто замирают. Эхо, гончие и глушители замирают на 3 секунды. На Короля, дракона, визера и вардена оно не действует.
 
@@ -139,17 +143,17 @@
 
 **Бой:** у Эха 15 сердец. Оно появляется в 6–12 блоках и повторяет твои звуки. С каждого, убитого тобой, падает **1 осколок голоса**. Нужно 3 для сюжета и ещё 3 на клинок и колокольчик.
 
-**Эхо-кристалл** (нотный блок в центре, 4 осколка аметиста крестом): **ПКМ** или сигнал редстоуна. Эхо и Король 8 секунд идут на звон, а шум у игроков в 16 блоках пропадает.
+**Эхо-кристалл** (нотный блок в центре, 4 медных слитка крестом): **ПКМ** или сигнал редстоуна. Эхо и Король 8 секунд идут на звон, а шум у игроков в 16 блоках пропадает.
 
 ### Возвращение голоса
-1. Соедини на верстаке **3 осколка голоса и аметистовый блок** в любом порядке.
+1. Соедини на верстаке **3 осколка голоса и золотой слиток** в любом порядке.
 2. Ночью встань рядом с алтарём с четырьмя горящими свечами, в лисьем облике.
 3. **ПКМ** с «Голосом лиса». Присесть не нужно.
 
-Откроется **лисий крик (V)**.
+Откроется **песнь лиса (V)**.
 
 ### Король Эха
-**Зов глубин:** эхо-кристалл, 2 алмаза и аметистовый блок в любом порядке. Используй **ПКМ** после возвращения голоса, ниже Y=50, под потолком. Расчисти зал хотя бы 3 блока в высоту, лучше 10×10.
+**Зов глубин:** эхо-кристалл, 2 алмаза и **Забытый куплет** из эхо-руин в любом порядке. «Зов» не тратится, перезарядка 60 с. Используй **ПКМ** после возвращения голоса, ниже Y=50, под потолком. Расчисти зал хотя бы 3 блока в высоту, лучше 10×10.
 
 **Король:** 80 сердец, полоса здоровья сверху. Каждые 10 секунд кричит, затемняет экран, если ты ближе 12 блоков, и зовёт слугу, если слуг мало.
 
@@ -160,16 +164,19 @@
 - при темноте уходи рывком (B);
 - эхо-кристалл отвлекает Короля на 8 секунд.
 
-**Награда:** Сердце Эха, 3–6 алмазов и эпилог в дневнике.
+**Награда:** Сердце Эха и 3–6 алмазов.
+
+### Финал: дуэт
+Ночью зажги свечи у алтаря и в лисьем облике нажми по нему **Сердцем Эха**. Появится Рин. Ты получишь **Лисий оберег**, **+4 сердца** в облике, а песнь лиса будет перезаряжаться за **10 секунд**.
 
 ### Предметы
 Все лежат во вкладке **«Голос лиса»**.
 
-**Колокольчик** (Г: золотой слиток, О: осколок голоса, А: осколок аметиста). Только в облике: тебе и игрокам в 10 блоках регенерация II на 8 с и 4 жёлтых сердца на 30 с. Перезарядка 30 с.
+**Колокольчик** (Г: золотой слиток, О: осколок голоса, М: медный слиток). Только в облике: тебе и игрокам в 10 блоках регенерация II на 8 с и 4 жёлтых сердца на 30 с. Перезарядка 30 с.
 ```
 . Г .
 Г О Г
-. А .
+. М .
 ```
 **Лисье печенье:** 2 пшеницы + сладкие ягоды = 4 штуки. Можно есть сытым, даёт регенерацию на 5 с.
 
@@ -179,22 +186,19 @@
 О
 П
 ```
-**Лисий оберег** (Г: золото, А: аметист, С: Сердце Эха): пока в инвентаре, в облике даёт огнестойкость и дыхание под водой.
-```
-. Г .
-А С А
-. А .
-```
+**Лисий оберег** (награда за финал, не крафтится): пока в инвентаре, в облике даёт огнестойкость и дыхание под водой.
 
 ### Враги
 | Враг | Где | Здоровье | Особенность | Добыча |
 |---|---|---|---|---|
 | Эхо | пещеры, на шум | 15 сердец | повторяет звуки | осколок голоса |
-| Гончая тени | ночь и тёмные пещеры | 7 сердец | быстрая, ходят парами | ягоды, нить |
-| Глушитель | ночь и тёмные пещеры | 30 сердец | замедляет и затемняет | аметист, железо |
+| Гончая тени | ночь и тёмные пещеры | 7 сердец | быстрая, по одной | ягоды, нить |
+| Глушитель | ночь и тёмные пещеры | 30 сердец | замедляет и затемняет | медь, железо |
 | Король Эха | по Зову | 80 сердец | темнота и слуги | Сердце Эха, алмазы |
 
-Гончие и глушители появляются только после ритуала, не больше четырёх рядом. **Факелы** не дают им появиться на освещённом месте. Без лисьего облика тени в темноте не видно.
+Гончие и Глушители — слуги Короля. Они появляются только после ритуала: не чаще раза в минуту и в среднем раз в 4 минуты, по одному, не больше двух рядом. **Факелы** не дают им появиться на освещённом месте. Без лисьего облика тени в темноте не видно.
+
+У каждого врага своя модель: Эхо — парящий дух лиса, Гончая — зверь с гребнем кристаллов, Глушитель — громила с зашитым ртом, Король — великан в мантии, короне и маске.
 
 ### Если не работает
 | Проблема | Что проверить |
@@ -224,7 +228,9 @@
 Play in **Survival** on **Easy or higher**: enemies do not appear in Creative or on Peaceful.
 
 ### Story
-Rin, a fox, used to sing in amethyst caves, and his songs put monsters to sleep. One day the Hollow Echo, which had nothing of its own, answered him and tried to take his voice. The song broke into shards.
+The **guide book** (in Russian) is given on first join and after each mod update. Get it again with **sneak + right-click** on the Fox Journal.
+
+Rin, a fox, used to sing in crystal caves, and his songs put monsters to sleep. One day the Hollow Echo, which had nothing of its own, answered him and tried to take his voice. The song broke into shards.
 
 Rin once led you out of a cave with that song, so only you can still hear him. To repay him you need a fox's ears, legs and toughness.
 
@@ -233,18 +239,18 @@ Chapters unlock in the **Fox Journal**, given on first join (also crafted from a
 ### Preparation
 | Item | Used for | Where to get it |
 |---|---|---|
-| 3 iron ingots, 1 amethyst shard | Tuning Fork | ore; amethyst geodes |
-| 4 moonstones + amethyst block | Moon Altar | Moon Ore; 4 shards 2×2 |
+| 3 iron ingots, 1 copper ingot | Tuning Fork | ore |
+| 4 moonstones + stone bricks | Moon Altar | Moon Ore; 4 stone 2×2 |
 | 4 candles | circle | string above honeycomb (found in the shrine) |
 | Flint and steel | lighting candles | iron + flint (found in the shrine) |
 | Sweet berries | ritual | taiga bushes (found in the shrine) |
 
 ### Tuning Fork
-Recipe (I: iron, A: amethyst shard):
+Recipe (I: iron, C: copper ingot):
 ```
 I . I
 . I .
-. A .
+. C .
 ```
 **Right-click** to use. 3 s cooldown, never breaks.
 - **Hollow:** shows the distance to open air behind a wall where you look, up to 24 blocks.
@@ -255,17 +261,19 @@ I . I
 ### Moon ore and structures
 **Moon Ore** glows in stone and deepslate between Y −48 and 48. Needs an **iron pickaxe** or better, drops Moonstone, works with Fortune. The Tuning Fork finds it.
 
-**Moon Altar:** 4 moonstones in a plus shape around an amethyst block.
+**Moon Altar:** 4 moonstones in a plus shape around stone bricks.
 
-**Fox Shrine** (surface: forests, taiga, plains, meadows, savanna): a stone platform with a ready altar, unlit candles and a chest with moonstones, berries, flint and steel.
+**Both structures are required by the story.** The Tuning Fork tells you the distance, direction and coordinates.
 
-**Echo Ruins** (underground): a tiled hall with an Echo Crystal, Moon Ore and a loot chest.
+**Fox Shrine** (surface: forests, taiga, plains, meadows, savanna): a stone platform with a ready altar, unlit candles and a chest with **Rin's Scroll** (required for the ritual), moonstones, berries, flint and steel.
+
+**Echo Ruins** (underground): a tiled hall with an Echo Crystal, Moon Ore and a chest holding the **Lost Verse** (needed to summon the King).
 
 With cheats: `/locate structure foxboy:fox_shrine`, `/locate structure foxboy:echo_ruins`. Ore and structures generate **only in new chunks**.
 
 ### Ritual
 1. Ring the Tuning Fork below Y=50 under a roof. Rin appears and tells you what to do.
-2. Craft the Moon Altar or find a shrine.
+2. Find a Fox Shrine and keep **Rin's Scroll** in your inventory. Use its altar or craft your own.
 3. Place 4 lit candles two blocks from the altar, one on each side.
 4. At night, **right-click the altar** with sweet berries.
 5. Open chat (**T**) and repeat Rin's spells. They are in Russian and must be typed as shown:
@@ -306,7 +314,7 @@ Only in fox form. Keys can be rebound in Controls.
 | **H** | Sniff | enemies within 40 blocks glow for 10 s | 10 s | scouting |
 | **J** | Shadow | 8 s invisibility, enemies lose you | 20 s | catching your breath |
 | **K** | Paw slam | 5 hearts and knockback, radius 5 | 7 s | crowded |
-| **V** | Fox scream | knockback and glow, radius 10 | 7 s | after restoring the voice |
+| **V** | Fox Song | radius 14: 8 hearts (12 to shadows), knockback and 5 s stun; heals the fox 5 hearts, removes darkness, slowness, poison and wither, clears noise | 20 s | your strongest move; after restoring the voice |
 
 A lone enemy and creepers just freeze when charmed. Echoes, hounds and silencers freeze for 3 s. The King, dragon, wither and warden are immune.
 
@@ -326,32 +334,35 @@ The bar shows from 20%. Noise builds half as fast after the voice returns.
 
 **Fight:** the Echo has 15 hearts, appears 6–12 blocks away and repeats your sounds. Each one you kill drops **1 Voice Shard**. You need 3 for the story and 3 more for the blade and bell.
 
-**Echo Crystal** (note block in the center, 4 amethyst shards in a plus shape): right-click or power with redstone. The Echo and the King walk to it for 8 s, and noise is cleared for players within 16 blocks.
+**Echo Crystal** (note block in the center, 4 copper ingots in a plus shape): right-click or power with redstone. The Echo and the King walk to it for 8 s, and noise is cleared for players within 16 blocks.
 
 ### Restoring the voice
-1. Craft **3 Voice Shards + an amethyst block**, any order.
+1. Craft **3 Voice Shards + a gold ingot**, any order.
 2. At night, in fox form, stand next to the altar with four lit candles.
 3. **Right-click** with the Fox Voice.
 
-This unlocks the **Fox scream (V)**.
+This unlocks the **Fox Song (V)**.
 
 ### Echo King
-**Call of the Deep:** Echo Crystal, 2 diamonds and an amethyst block, any order. Right-click it after restoring the voice, below Y=50, under a roof. Clear a room at least 3 blocks high, ideally 10×10.
+**Call of the Deep:** Echo Crystal, 2 diamonds and the **Lost Verse** from the Echo Ruins, any order. The Call is not consumed, 60 s cooldown. Right-click it after restoring the voice, below Y=50, under a roof. Clear a room at least 3 blocks high, ideally 10×10.
 
 **The King:** 80 hearts with a boss bar. Every 10 s he screeches, darkens your screen if you are within 12 blocks, and calls a servant if he has few.
 
 **Tactics:** bring the bell, 16+ cookies and the blade. Use Fox fire from afar, Paw slam against servants, Dash out of the darkness, and the Echo Crystal to distract him for 8 s.
 
-**Reward:** Echo Heart, 3–6 diamonds and the journal epilogue.
+**Reward:** Echo Heart and 3–6 diamonds.
+
+### Finale: the duet
+At night, with candles lit, right-click the altar in fox form with the **Echo Heart**. You get the **Fox Amulet**, **+4 hearts** in the form, and Fox Song recharges in **10 s**.
 
 ### Items
 All are in the **Voice of the Fox** creative tab.
 
-**Fox Bell** (G: gold ingot, V: voice shard, A: amethyst shard). Fox only: you and players within 10 blocks get Regeneration II for 8 s and 4 absorption hearts for 30 s. 30 s cooldown.
+**Fox Bell** (G: gold ingot, V: voice shard, C: copper ingot). Fox only: you and players within 10 blocks get Regeneration II for 8 s and 4 absorption hearts for 30 s. 30 s cooldown.
 ```
 . G .
 G V G
-. A .
+. C .
 ```
 **Fox Cookie:** 2 wheat + sweet berries = 4. Edible when full, gives 5 s of Regeneration.
 
@@ -361,22 +372,17 @@ V
 V
 S
 ```
-**Fox Amulet** (G: gold, A: amethyst, H: Echo Heart): in your inventory it gives the fox fire resistance and water breathing.
-```
-. G .
-A H A
-. A .
-```
+**Fox Amulet** (finale reward, not craftable): in your inventory it gives the fox fire resistance and water breathing.
 
 ### Enemies
 | Enemy | Where | Health | Trait | Drops |
 |---|---|---|---|---|
 | Echo | caves, drawn by noise | 15 hearts | mimics sounds | Voice Shard |
 | Shade Hound | night and dark caves | 7 hearts | fast, in pairs | berries, string |
-| Silencer | night and dark caves | 30 hearts | slows and darkens | amethyst, iron |
+| Silencer | night and dark caves | 30 hearts | slows and darkens | copper, iron |
 | Echo King | summoned | 80 hearts | darkness and servants | Echo Heart, diamonds |
 
-Hounds and silencers appear only after the ritual, at most four nearby. **Torches** stop them spawning in lit spots. Without the fox form, shadows are invisible in the dark.
+Hounds and Silencers are the King's servants. They appear only after the ritual, one at a time, about once every 4 minutes, at most two nearby. **Torches** stop them spawning. Every enemy has its own model.
 
 ### Troubleshooting
 | Problem | Check |
