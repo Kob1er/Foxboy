@@ -1,6 +1,6 @@
 # Голос лиса / Voice of the Fox
 
-**Minecraft Java 1.20.1 · Fabric · версия 3.3.0**
+**Minecraft Java 1.20.1 · Fabric · версия 3.3.1**
 
 Мод о лисе Рине, чей голос пещеры разбили на осколки. Ты принимаешь его облик, сражаешься с тенями и возвращаешь ему песню.
 
@@ -117,12 +117,12 @@
 
 | Клавиша | Название | Что делает | Перезарядка | Когда пригодится |
 |---|---|---|---|---|
-| **Z** | Умиление | в радиусе 12 блоков враги 8 с дерутся друг с другом | 14 с | окружили |
+| **Z** | Умиление | в радиусе 12 блоков враги 8 с дерутся друг с другом | 10 с | окружили |
 | **B** | Рывок | бросок по направлению взгляда | 2 с | убежать, перепрыгнуть пропасть |
 | **N** | Лисий огонь | 6 сердец урона и поджог, до 20 блоков | 3 с | враг издалека |
-| **H** | Нюх | враги в 40 блоках светятся 10 с | 10 с | разведка пещеры |
-| **J** | Тень | невидимость 8 с, враги теряют цель | 20 с | передышка |
-| **K** | Удар лапами | 5 сердец урона и отброс в радиусе 5 | 7 с | толпа вплотную |
+| **H** | Нюх | враги в 40 блоках светятся 10 с | 5 с | разведка пещеры |
+| **J** | Тень | невидимость 8 с, враги теряют цель | 10 с | передышка |
+| **K** | Удар лапами | 5 сердец урона и отброс в радиусе 5 | 4 с | толпа вплотную |
 | **V** | Песнь лиса | радиус 14: 8 сердец урона (теням 12), отброс и оглушение на 5 с; лечит лиса на 5 сердец, снимает темноту, медлительность, яд и иссушение, сбрасывает шум | 20 с | главный удар, против Короля; только после возвращения голоса |
 
 **Про умиление:** одиночный враг и криперы просто замирают. Эхо, гончие и глушители замирают на 3 секунды. На Короля, дракона, визера и вардена оно не действует.
@@ -308,12 +308,12 @@ Only in fox form. Keys can be rebound in Controls.
 
 | Key | Name | Effect | Cooldown | Use it when |
 |---|---|---|---|---|
-| **Z** | Cute charm | enemies within 12 blocks fight each other for 8 s | 14 s | surrounded |
+| **Z** | Cute charm | enemies within 12 blocks fight each other for 8 s | 10 s | surrounded |
 | **B** | Dash | leap where you look | 2 s | escaping, crossing gaps |
 | **N** | Fox fire | 6 hearts and fire, up to 20 blocks | 3 s | ranged enemy |
-| **H** | Sniff | enemies within 40 blocks glow for 10 s | 10 s | scouting |
-| **J** | Shadow | 8 s invisibility, enemies lose you | 20 s | catching your breath |
-| **K** | Paw slam | 5 hearts and knockback, radius 5 | 7 s | crowded |
+| **H** | Sniff | enemies within 40 blocks glow for 10 s | 5 s | scouting |
+| **J** | Shadow | 8 s invisibility, enemies lose you | 10 s | catching your breath |
+| **K** | Paw slam | 5 hearts and knockback, radius 5 | 4 s | crowded |
 | **V** | Fox Song | radius 14: 8 hearts (12 to shadows), knockback and 5 s stun; heals the fox 5 hearts, removes darkness, slowness, poison and wither, clears noise | 20 s | your strongest move; after restoring the voice |
 
 A lone enemy and creepers just freeze when charmed. Echoes, hounds and silencers freeze for 3 s. The King, dragon, wither and warden are immune.
