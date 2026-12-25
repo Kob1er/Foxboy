@@ -8,7 +8,7 @@ jobs:
       - name: unzip
         run: |
           ZIP=$(ls Voice*.zip 2>/dev/null | sort -V | tail -n 1)
-          if [ -n "$ZIP" ]; then unzip -o "$ZIP"; fi
+          if [ -n "$ZIP" ]; then rm -rf src; unzip -o "$ZIP"; fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
